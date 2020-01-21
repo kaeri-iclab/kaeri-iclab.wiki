@@ -3,7 +3,5 @@
 kaeri-iclab.github.io/_sass/minimal-mistakes/_page.scss
 
 검색어
-
-페이지 컨텐츠 a:not(.btn)
-
-아카이브 목록 archive__item-title
+- 페이지 컨텐츠 a:not(.btn)
+- 아카이브 목록 archive__item-title
